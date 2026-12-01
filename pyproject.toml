@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "r2cloudupload"
-version = "0.0.2"
+version = "0.0.3"
 description = "Sends image files to a Cloudflare R2 bucket"
 authors = [
   {name = "Shariq Torres", email = "shariq.torres@gmail.com"}
@@ -31,17 +31,17 @@ dev = [
 ]
 
 [project.urls]
-Repository = "https://github.com/ShariqT/r2cloudupload"
-BugTracker = "https://github.com/ShariqT/r2cloudupload/issues"
-Documentation = "https://github.com/ShariqT/r2cloudupload/wiki"
+Repository = "https://github.com/ShariqT/Cloudflare-R2-ComfyUI-node"
+BugTracker = "https://github.com/ShariqT/Cloudflare-R2-ComfyUI-node/issues"
+Documentation = "https://github.com/ShariqT/Cloudflare-R2-ComfyUI-node/wiki"
 
 
 [tool.comfy]
-PublisherId = "ShariqT"
+PublisherId = "shariqtorres"
 DisplayName = "R2CloudUpload"
 Icon = ""
 Tags = []
-Repository = "https://github.com/ShariqT/r2cloudupload"
+Repository = "https://github.com/ShariqT/Cloudflare-R2-ComfyUI-node"
 
 includes = []
 
